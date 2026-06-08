@@ -1,0 +1,49 @@
+[project]
+name = "memorynote3"
+version = "0.1.0"
+description = "Local structured memory store with rule-based decision engine for AI and automation"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "MemoryNote3 contributors" }]
+keywords = ["memory", "decision-engine", "zeromq", "local-first", "rules"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "PyQt6>=6.6.0",
+    "pyzmq>=25.0.0",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+memorynote3 = "cli:main"
+
+[project.urls]
+Homepage = "https://github.com/weiguang/memorynote3"
+Documentation = "https://github.com/weiguang/memorynote3#readme"
+Repository = "https://github.com/weiguang/memorynote3"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = [
+    "memory_engine",
+    "decision_engine",
+    "context_store",
+    "zmq_server",
+    "api_server",
+    "cli",
+    "version",
+]

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.spec
+.venv/
+venv/
+.env
+
+# User data (never commit personal memories)
+data/*.json
+!data/.gitkeep
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# PyInstaller / packaging
+*.exe
+_internal/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sample-ref-001",
+    "type": "词条",
+    "content": {
+      "description": "429 Too Many Requests：客户端请求频率超限，应退避后重试。",
+      "structured": {"code": 429, "category": "http"}
+    },
+    "timestamp": "2026-06-08T12:00:00",
+    "source": "reference",
+    "tags": ["HTTP", "参考库"],
+    "links": []
+  },
+  {
+    "id": "sample-rule-001",
+    "type": "决策规则",
+    "content": {
+      "description": "IF status=429 THEN 推荐 retry_with_backoff",
+      "structured": {
+        "conditions": {
+          "status": "429"
+        },
+        "recommended_action": "retry_with_backoff",
+        "confidence": 0.9
+      }
+    },
+    "timestamp": "2026-06-08T12:00:01",
+    "source": "derived_rule",
+    "tags": ["规则", "重试"],
+    "links": []
+  }
+]
